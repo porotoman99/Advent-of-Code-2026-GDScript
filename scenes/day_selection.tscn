@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://woiyyyfmf0y3"]
+
+[ext_resource type="Script" uid="uid://w0i00xfry18k" path="res://scripts/day_selection.gd" id="1_jvu5b"]
+
+[sub_resource type="Theme" id="Theme_wxqqy"]
+
+[node name="DaySelection" type="Node2D" unique_id=1896980202]
+script = ExtResource("1_jvu5b")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=773941092]
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0.16078432, 0.16078432, 0.16078432, 1)
+
+[node name="Buttons" type="Node2D" parent="." unique_id=632737095]
+
+[node name="ButtonDay01" type="Button" parent="Buttons" unique_id=1711768632]
+offset_left = 64.0
+offset_top = 32.0
+offset_right = 128.0
+offset_bottom = 64.0
+theme = SubResource("Theme_wxqqy")
+text = "Day 01"
+
+[node name="ButtonClose" type="Button" parent="." unique_id=1289964896]
+visible = false
+offset_left = 1024.0
+offset_top = 32.0
+offset_right = 1088.0
+offset_bottom = 64.0
+text = "Back"
+
+[node name="DayContainer" type="Node2D" parent="." unique_id=1364943458]
+visible = false
+
+[node name="ButtonExit" type="Button" parent="." unique_id=1326555491]
+offset_left = 1024.0
+offset_top = 32.0
+offset_right = 1088.0
+offset_bottom = 64.0
+text = "Exit"
+
+[connection signal="pressed" from="Buttons/ButtonDay01" to="." method="_on_button_day_01_pressed"]
+[connection signal="pressed" from="ButtonClose" to="." method="_on_button_close_pressed"]
+[connection signal="pressed" from="ButtonExit" to="." method="_on_button_exit_pressed"]
