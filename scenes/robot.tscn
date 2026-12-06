@@ -1,0 +1,285 @@
+[gd_scene format=3 uid="uid://duaiwu061ymcn"]
+
+[ext_resource type="StyleBox" uid="uid://cpye8sndg6yin" path="res://resources/base_metal.tres" id="1_i42o3"]
+[ext_resource type="Script" uid="uid://dscrkv2tp3g3o" path="res://scripts/robot.gd" id="1_rcrfe"]
+[ext_resource type="StyleBox" uid="uid://du62yf4q5dvqj" path="res://resources/border_metal.tres" id="2_rcrfe"]
+[ext_resource type="StyleBox" uid="uid://chs0j60hfjs57" path="res://resources/front_metal.tres" id="3_xwnim"]
+[ext_resource type="StyleBox" uid="uid://dm0t4m1vkom8v" path="res://resources/robot_eye.tres" id="5_xwnim"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q5kvo"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.2, 0.2, 0.2, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0, 0, 0, 0)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e20l1"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0.1, 0.1, 0.1, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0, 0, 0, 0)
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ujkns"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+shadow_color = Color(0, 0, 0, 0)
+anti_aliasing = false
+
+[sub_resource type="Animation" id="Animation_4ru31"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel7/Node2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_b4ksi"]
+resource_name = "tread_move"
+length = 0.19999999999999998
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Panel7/Node2D:position")
+tracks/0/interp = 0
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.10074892),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pw6bu"]
+_data = {
+&"RESET": SubResource("Animation_4ru31"),
+&"tread_move": SubResource("Animation_b4ksi")
+}
+
+[node name="Robot" type="Node2D" unique_id=1500211520]
+script = ExtResource("1_rcrfe")
+
+[node name="Panel7" type="Panel" parent="." unique_id=1763925978]
+clip_children = 2
+offset_left = 9.0
+offset_top = 48.0
+offset_right = 53.0
+offset_bottom = 64.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_q5kvo")
+metadata/_edit_use_anchors_ = true
+
+[node name="Node2D" type="Node2D" parent="Panel7" unique_id=1050301586]
+
+[node name="ColorRect" type="ColorRect" parent="Panel7/Node2D" unique_id=1561335933]
+offset_left = 25.0
+offset_right = 44.0
+offset_bottom = 2.0000029
+color = Color(0.09803922, 0.09803922, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect2" type="ColorRect" parent="Panel7/Node2D" unique_id=983760880]
+offset_left = 25.0
+offset_top = 4.0
+offset_right = 44.0
+offset_bottom = 5.999854
+color = Color(0.09803922, 0.09803922, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect3" type="ColorRect" parent="Panel7/Node2D" unique_id=5624547]
+offset_left = 25.0
+offset_top = 8.0
+offset_right = 44.0
+offset_bottom = 10.0
+color = Color(0.09803922, 0.09803922, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect4" type="ColorRect" parent="Panel7/Node2D" unique_id=459451906]
+offset_left = 25.0
+offset_top = 12.0
+offset_right = 44.0
+offset_bottom = 14.0
+color = Color(0.09803922, 0.09803922, 0.09803922, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel" type="Panel" parent="." unique_id=871678925]
+offset_left = 9.0
+offset_top = 48.0
+offset_right = 37.0
+offset_bottom = 64.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_e20l1")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel4" type="Panel" parent="." unique_id=758854526]
+offset_left = 11.0
+offset_top = 50.0
+offset_right = 35.0
+offset_bottom = 62.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ujkns")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel5" type="Panel" parent="." unique_id=1776400688]
+offset_left = 11.0
+offset_top = 50.0
+offset_right = 25.0
+offset_bottom = 62.0
+theme_override_styles/panel = ExtResource("1_i42o3")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel17" type="Panel" parent="." unique_id=389133563]
+offset_left = 11.0
+offset_top = 50.0
+offset_right = 23.0
+offset_bottom = 62.0
+theme_override_styles/panel = ExtResource("2_rcrfe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel6" type="Panel" parent="." unique_id=1710779778]
+offset_left = 13.0
+offset_top = 52.0
+offset_right = 21.0
+offset_bottom = 60.0
+theme_override_styles/panel = ExtResource("3_xwnim")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel15" type="Panel" parent="." unique_id=1382553201]
+offset_left = 23.0
+offset_top = 50.0
+offset_right = 35.0
+offset_bottom = 62.0
+theme_override_styles/panel = ExtResource("2_rcrfe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel16" type="Panel" parent="." unique_id=855697543]
+offset_left = 25.0
+offset_top = 52.0
+offset_right = 33.0
+offset_bottom = 60.0
+theme_override_styles/panel = ExtResource("3_xwnim")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel3" type="Panel" parent="." unique_id=1650212448]
+offset_left = 16.0
+offset_top = 24.0
+offset_right = 48.0
+offset_bottom = 48.0
+theme_override_styles/panel = ExtResource("1_i42o3")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel8" type="Panel" parent="." unique_id=1927975878]
+offset_left = 32.0
+offset_top = 24.0
+offset_right = 48.0
+offset_bottom = 48.0
+theme_override_styles/panel = ExtResource("2_rcrfe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel12" type="Panel" parent="." unique_id=1374366]
+offset_left = 34.0
+offset_top = 26.0
+offset_right = 46.0
+offset_bottom = 46.0
+theme_override_styles/panel = ExtResource("3_xwnim")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel2" type="Panel" parent="." unique_id=1687117213]
+offset_left = 8.0
+offset_right = 56.0
+offset_bottom = 24.0
+theme_override_styles/panel = ExtResource("1_i42o3")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel9" type="Panel" parent="." unique_id=629515347]
+offset_left = 24.0
+offset_right = 56.0
+offset_bottom = 24.0
+theme_override_styles/panel = ExtResource("2_rcrfe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel13" type="Panel" parent="." unique_id=1507478597]
+offset_left = 26.0
+offset_top = 2.0
+offset_right = 54.0
+offset_bottom = 22.0
+theme_override_styles/panel = ExtResource("3_xwnim")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel10" type="Panel" parent="." unique_id=1695830477]
+offset_left = 41.0
+offset_top = 7.0
+offset_right = 53.0
+offset_bottom = 17.0
+theme_override_styles/panel = ExtResource("1_i42o3")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel11" type="Panel" parent="." unique_id=19314313]
+offset_left = 43.0
+offset_top = 7.0
+offset_right = 53.0
+offset_bottom = 17.0
+theme_override_styles/panel = ExtResource("2_rcrfe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel14" type="Panel" parent="." unique_id=1528371686]
+offset_left = 45.0
+offset_top = 9.0
+offset_right = 51.0
+offset_bottom = 15.0
+theme_override_styles/panel = ExtResource("5_xwnim")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel18" type="Panel" parent="." unique_id=875950598]
+offset_left = 29.0
+offset_top = 7.0
+offset_right = 41.0
+offset_bottom = 17.0
+theme_override_styles/panel = ExtResource("1_i42o3")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel19" type="Panel" parent="." unique_id=1726432945]
+offset_left = 31.0
+offset_top = 7.0
+offset_right = 41.0
+offset_bottom = 17.0
+theme_override_styles/panel = ExtResource("2_rcrfe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Panel20" type="Panel" parent="." unique_id=664786014]
+offset_left = 33.0
+offset_top = 9.0
+offset_right = 39.0
+offset_bottom = 15.0
+theme_override_styles/panel = ExtResource("5_xwnim")
+metadata/_edit_use_anchors_ = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1006904948]
+libraries/ = SubResource("AnimationLibrary_pw6bu")

@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://bioimengw3bx0"]
+
+[ext_resource type="Script" uid="uid://diveswq77p0lx" path="res://scripts/day_01.gd" id="1_wckcm"]
+
+[sub_resource type="Gradient" id="Gradient_ctr0n"]
+colors = PackedColorArray(0.16078432, 0.16078432, 0.16078432, 0, 0.16078432, 0.16078432, 0.16078432, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_5wlyg"]
+gradient = SubResource("Gradient_ctr0n")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_8untv"]
+texture = SubResource("GradientTexture1D_5wlyg")
+
+[sub_resource type="Gradient" id="Gradient_csj2a"]
+colors = PackedColorArray(0.16078432, 0.16078432, 0.16078432, 1, 0.16078432, 0.16078432, 0.16078432, 0)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_4u5wr"]
+gradient = SubResource("Gradient_csj2a")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_i0pbo"]
+texture = SubResource("GradientTexture1D_4u5wr")
+
+[node name="Day01" type="Node2D" unique_id=1306714346]
+script = ExtResource("1_wckcm")
+
+[node name="InputLabel" type="Label" parent="." unique_id=366890426]
+offset_left = 64.0
+offset_top = 32.0
+offset_right = 128.0
+offset_bottom = 64.0
+text = "Input:"
+vertical_alignment = 1
+
+[node name="InputValue" type="TextEdit" parent="." unique_id=349647525]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 384.0
+offset_bottom = 256.0
+
+[node name="Calc" type="Button" parent="." unique_id=1359352210]
+offset_left = 64.0
+offset_top = 272.0
+offset_right = 192.0
+offset_bottom = 320.0
+text = "Calculate!"
+
+[node name="Output1" type="Node2D" parent="." unique_id=1179953000]
+
+[node name="OutputLabel" type="Label" parent="Output1" unique_id=900562637]
+offset_left = 64.0
+offset_top = 448.0
+offset_right = 207.0
+offset_bottom = 480.0
+text = "Output (Part One):"
+vertical_alignment = 1
+
+[node name="OutputValue" type="Label" parent="Output1" unique_id=265795547]
+offset_left = 64.0
+offset_top = 480.0
+offset_right = 256.0
+offset_bottom = 512.0
+
+[node name="ButtonCopy" type="Button" parent="Output1" unique_id=507393990]
+visible = false
+offset_left = 256.0
+offset_top = 480.0
+offset_right = 320.0
+offset_bottom = 512.0
+text = "Copy"
+
+[node name="LabelCopy" type="Label" parent="Output1" unique_id=1848675630]
+visible = false
+offset_left = 336.0
+offset_top = 480.0
+offset_right = 448.0
+offset_bottom = 512.0
+text = "Copied!"
+vertical_alignment = 1
+
+[node name="Output2" type="Node2D" parent="." unique_id=92876164]
+position = Vector2(0, 96)
+
+[node name="OutputLabel" type="Label" parent="Output2" unique_id=453494849]
+offset_left = 64.0
+offset_top = 448.0
+offset_right = 207.0
+offset_bottom = 480.0
+text = "Output (Part Two):"
+vertical_alignment = 1
+
+[node name="OutputValue" type="Label" parent="Output2" unique_id=1666067976]
+offset_left = 64.0
+offset_top = 480.0
+offset_right = 256.0
+offset_bottom = 512.0
+
+[node name="ButtonCopy" type="Button" parent="Output2" unique_id=1121830237]
+visible = false
+offset_left = 256.0
+offset_top = 480.0
+offset_right = 320.0
+offset_bottom = 512.0
+text = "Copy"
+
+[node name="LabelCopy" type="Label" parent="Output2" unique_id=1247656967]
+visible = false
+offset_left = 336.0
+offset_top = 480.0
+offset_right = 448.0
+offset_bottom = 512.0
+text = "Copied!"
+vertical_alignment = 1
+
+[node name="Visualization" type="Node2D" parent="." unique_id=6077228]
+position = Vector2(448, 64)
+
+[node name="Label" type="Label" parent="Visualization" unique_id=1634949235]
+offset_top = -24.0
+offset_right = 128.0
+text = "Visualization:"
+vertical_alignment = 1
+
+[node name="Gap" type="Node2D" parent="Visualization" unique_id=570337762]
+visible = false
+z_index = 1
+position = Vector2(288, 0)
+
+[node name="Panel" type="ColorRect" parent="Visualization/Gap" unique_id=1131463218]
+offset_top = -16.0
+offset_right = 64.0
+offset_bottom = 512.0
+color = Color(0.16078432, 0.16078432, 0.16078432, 1)
+
+[node name="Label" type="Label" parent="Visualization/Gap" unique_id=1001251376]
+offset_top = 408.0
+offset_right = 64.0
+offset_bottom = 512.0
+theme_override_font_sizes/font_size = 64
+text = "…"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="GradientLeft" type="Panel" parent="Visualization/Gap" unique_id=1433785943]
+offset_left = -32.0
+offset_top = -16.0
+offset_bottom = 512.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_8untv")
+
+[node name="GradientRight" type="Panel" parent="Visualization/Gap" unique_id=1539946059]
+offset_left = 64.0
+offset_top = -16.0
+offset_right = 96.0
+offset_bottom = 512.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_i0pbo")
+
+[node name="CrateStacks" type="Node2D" parent="Visualization" unique_id=589048292]
+
+[connection signal="pressed" from="Calc" to="." method="_on_calc_pressed"]
+[connection signal="pressed" from="Output1/ButtonCopy" to="." method="_on_button_copy_pressed"]
+[connection signal="pressed" from="Output2/ButtonCopy" to="." method="_on_button_copy_2_pressed"]

@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://dtpk1yl6yf22g"]
+
+[ext_resource type="Script" uid="uid://weygvvlqmcmq" path="res://scripts/day_02.gd" id="1_qc1qc"]
+
+[node name="Day02" type="Node2D" unique_id=1306714346]
+script = ExtResource("1_qc1qc")
+
+[node name="InputLabel" type="Label" parent="." unique_id=366890426]
+offset_left = 64.0
+offset_top = 32.0
+offset_right = 128.0
+offset_bottom = 64.0
+text = "Input:"
+vertical_alignment = 1
+
+[node name="InputValue" type="TextEdit" parent="." unique_id=349647525]
+offset_left = 64.0
+offset_top = 64.0
+offset_right = 384.0
+offset_bottom = 256.0
+wrap_mode = 1
+
+[node name="Calc" type="Button" parent="." unique_id=1359352210]
+offset_left = 64.0
+offset_top = 272.0
+offset_right = 192.0
+offset_bottom = 320.0
+text = "Calculate!"
+
+[node name="Output1" type="Node2D" parent="." unique_id=1179953000]
+
+[node name="OutputLabel" type="Label" parent="Output1" unique_id=900562637]
+offset_left = 64.0
+offset_top = 448.0
+offset_right = 207.0
+offset_bottom = 480.0
+text = "Output (Part One):"
+vertical_alignment = 1
+
+[node name="OutputValue" type="Label" parent="Output1" unique_id=265795547]
+offset_left = 64.0
+offset_top = 480.0
+offset_right = 256.0
+offset_bottom = 512.0
+
+[node name="ButtonCopy" type="Button" parent="Output1" unique_id=507393990]
+visible = false
+offset_left = 256.0
+offset_top = 480.0
+offset_right = 320.0
+offset_bottom = 512.0
+text = "Copy"
+
+[node name="LabelCopy" type="Label" parent="Output1" unique_id=1848675630]
+visible = false
+offset_left = 336.0
+offset_top = 480.0
+offset_right = 448.0
+offset_bottom = 512.0
+text = "Copied!"
+vertical_alignment = 1
+
+[node name="Output2" type="Node2D" parent="." unique_id=92876164]
+position = Vector2(0, 96)
+
+[node name="OutputLabel" type="Label" parent="Output2" unique_id=453494849]
+offset_left = 64.0
+offset_top = 448.0
+offset_right = 207.0
+offset_bottom = 480.0
+text = "Output (Part Two):"
+vertical_alignment = 1
+
+[node name="OutputValue" type="Label" parent="Output2" unique_id=1666067976]
+offset_left = 64.0
+offset_top = 480.0
+offset_right = 256.0
+offset_bottom = 512.0
+
+[node name="ButtonCopy" type="Button" parent="Output2" unique_id=1121830237]
+visible = false
+offset_left = 256.0
+offset_top = 480.0
+offset_right = 320.0
+offset_bottom = 512.0
+text = "Copy"
+
+[node name="LabelCopy" type="Label" parent="Output2" unique_id=1247656967]
+visible = false
+offset_left = 336.0
+offset_top = 480.0
+offset_right = 448.0
+offset_bottom = 512.0
+text = "Copied!"
+vertical_alignment = 1
+
+[node name="Visualization" type="Node2D" parent="." unique_id=6077228]
+position = Vector2(448, 64)
+
+[node name="Label" type="Label" parent="Visualization" unique_id=1634949235]
+offset_top = -24.0
+offset_right = 128.0
+text = "Visualization:"
+vertical_alignment = 1
+
+[connection signal="pressed" from="Calc" to="." method="_on_calc_pressed"]
+[connection signal="pressed" from="Output1/ButtonCopy" to="." method="_on_button_copy_pressed"]
+[connection signal="pressed" from="Output2/ButtonCopy" to="." method="_on_button_copy_2_pressed"]

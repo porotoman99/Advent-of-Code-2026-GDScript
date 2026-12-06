@@ -1,0 +1,234 @@
+[gd_scene format=3 uid="uid://dtpk1yl6yf22g"]
+
+[ext_resource type="Script" uid="uid://weygvvlqmcmq" path="res://scripts/day_02.gd" id="1_qc1qc"]
+[ext_resource type="PackedScene" uid="uid://cbqkpgo0vrxp4" path="res://scenes/io_group.tscn" id="2_7m4xa"]
+[ext_resource type="PackedScene" uid="uid://duaiwu061ymcn" path="res://scenes/robot.tscn" id="3_ytce3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_432bs"]
+size = Vector2(640, 512)
+
+[node name="Day02" type="Node2D" unique_id=1306714346]
+script = ExtResource("1_qc1qc")
+
+[node name="IoGroup" parent="." unique_id=1961547148 instance=ExtResource("2_7m4xa")]
+
+[node name="Visualization" type="Area2D" parent="." unique_id=604086868]
+position = Vector2(448, 64)
+
+[node name="Label" type="Label" parent="Visualization" unique_id=1634949235]
+offset_top = -24.0
+offset_right = 128.0
+text = "Visualization:"
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Visualization" unique_id=528091777]
+position = Vector2(320, 256)
+shape = SubResource("RectangleShape2D_432bs")
+
+[node name="PathMask" type="Control" parent="Visualization" unique_id=1352928756]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_top = 320.0
+offset_right = 640.0
+offset_bottom = 448.0
+
+[node name="Path" type="Node2D" parent="Visualization/PathMask" unique_id=9757817]
+
+[node name="Red1" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=902500079]
+offset_left = 296.00006
+offset_top = -72.000015
+offset_right = 397.8233
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(1, 0, 0, 1)
+
+[node name="Orange1" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=839540249]
+offset_left = 440.0
+offset_top = -72.000015
+offset_right = 541.82324
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(1, 0.5019608, 0, 1)
+
+[node name="Yellow1" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=867562074]
+offset_left = 584.0
+offset_top = -72.000015
+offset_right = 685.82324
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(1, 1, 0, 1)
+
+[node name="Green1" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=2007727828]
+offset_left = 728.0
+offset_top = -72.00008
+offset_right = 829.82324
+offset_bottom = 218.66557
+rotation = 0.7853982
+color = Color(0, 1, 0, 1)
+
+[node name="Blue1" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1954029752]
+offset_left = 872.0
+offset_top = -72.000015
+offset_right = 973.82324
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(0, 0, 1, 1)
+
+[node name="Violet1" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1625468601]
+offset_left = 1016.00006
+offset_top = -72.000015
+offset_right = 1117.8232
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(1, 0, 1, 1)
+
+[node name="Red2" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1769182746]
+offset_left = 1157.5316
+offset_top = -71.999954
+offset_right = 1259.3549
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0, 0, 1)
+
+[node name="Orange2" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1783018892]
+offset_left = 1301.5315
+offset_top = -71.999954
+offset_right = 1403.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0.5019608, 0, 1)
+
+[node name="Yellow2" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=221113449]
+offset_left = 1445.5315
+offset_top = -71.999954
+offset_right = 1547.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 1, 0, 1)
+
+[node name="Green2" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1907056790]
+offset_left = 1589.5315
+offset_top = -72.000015
+offset_right = 1691.3547
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(0, 1, 0, 1)
+
+[node name="Blue2" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=429222221]
+offset_left = 1733.5315
+offset_top = -71.999954
+offset_right = 1835.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(0, 0, 1, 1)
+
+[node name="Violet2" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=640127747]
+offset_left = 1877.5316
+offset_top = -71.999954
+offset_right = 1979.3549
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0, 1, 1)
+
+[node name="Red3" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1556500724]
+offset_left = 2021.5316
+offset_top = -71.999954
+offset_right = 2123.355
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0, 0, 1)
+
+[node name="Orange3" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1387063964]
+offset_left = 2165.5315
+offset_top = -71.999954
+offset_right = 2267.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0.5019608, 0, 1)
+
+[node name="Yellow3" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1783333657]
+offset_left = 2309.5315
+offset_top = -71.999954
+offset_right = 2411.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 1, 0, 1)
+
+[node name="Green3" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1481129843]
+offset_left = 2453.5315
+offset_top = -72.000015
+offset_right = 2555.3547
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(0, 1, 0, 1)
+
+[node name="Blue3" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=814315619]
+offset_left = 2597.5315
+offset_top = -71.999954
+offset_right = 2699.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(0, 0, 1, 1)
+
+[node name="Violet3" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1426788972]
+offset_left = 2741.5317
+offset_top = -71.999954
+offset_right = 2843.355
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0, 1, 1)
+
+[node name="Red4" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=129760145]
+offset_left = 2885.5317
+offset_top = -71.999954
+offset_right = 2987.355
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0, 0, 1)
+
+[node name="Orange4" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1224278841]
+offset_left = 3029.5315
+offset_top = -71.999954
+offset_right = 3131.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0.5019608, 0, 1)
+
+[node name="Yellow4" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1358856034]
+offset_left = 3173.5315
+offset_top = -71.999954
+offset_right = 3275.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 1, 0, 1)
+
+[node name="Green4" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1394784653]
+offset_left = 3317.5315
+offset_top = -72.000015
+offset_right = 3419.3547
+offset_bottom = 218.66563
+rotation = 0.7853982
+color = Color(0, 1, 0, 1)
+
+[node name="Blue4" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=829658460]
+offset_left = 3461.5315
+offset_top = -71.999954
+offset_right = 3563.3547
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(0, 0, 1, 1)
+
+[node name="Violet4" type="ColorRect" parent="Visualization/PathMask/Path" unique_id=1574266411]
+offset_left = 3605.5317
+offset_top = -71.999954
+offset_right = 3707.355
+offset_bottom = 218.6657
+rotation = 0.7853982
+color = Color(1, 0, 1, 1)
+
+[node name="Robot" parent="Visualization" unique_id=1500211520 instance=ExtResource("3_ytce3")]
+position = Vector2(96, 128)
+scale = Vector2(4, 4)
+
+[connection signal="calc_pressed" from="IoGroup" to="." method="_on_calc_pressed"]
